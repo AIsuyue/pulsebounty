@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseBounty — On-Chain Bounty Escrow on Gno.land</title>
+  <style>
+    :root { --bg: #0b1020; --card: #131b33; --border: #253259; --accent: #38bdf8; --green: #34d399; --text: #e2e8f0; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.4); color: var(--accent); font-size: 13px; font-weight: 600; }
+    h1 { font-size: 40px; margin: 16px 0 10px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 18px; max-width: 720px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 36px; }
+    .btn { text-decoration: none; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--border); color: var(--text); background: var(--card); }
+    .btn.primary { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: transparent; color: #fff; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .stat .k { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .stat .v { font-size: 24px; font-weight: 700; color: var(--green); margin-top: 6px; }
+    video { width: 100%; border-radius: 10px; border: 1px solid var(--border); background: #000; }
+    code { background: rgba(148,163,184,0.15); padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Live on Gno.land Onyx Testnet (onyx-1) · Gno 0.9</span>
+    <h1>PulseBounty</h1>
+    <p class="sub">Trustless native <code>ugnot</code> bounty escrow, community co-funding, instant sponsor payouts, and composable on-chain builder reputation — rendered 100% natively via <code>gnoweb</code>.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://latest.testnets.gno.land/r/g15zvyg5pumcg7wy63q7mcdjgav030qhmaqu556z/pulsebounty" target="_blank">Open Live gnoweb Realm →</a>
+      <a class="btn" href="https://latest.testnets.gno.land/r/g15zvyg5pumcg7wy63q7mcdjgav030qhmaqu556z/pulsebounty:leaderboard" target="_blank">View Live Leaderboard</a>
+      <a class="btn" href="https://github.com/AIsuyue/pulsebounty" target="_blank">GitHub Source (MIT)</a>
+    </div>
+
+    <div class="grid">
+      <div class="stat"><div class="k">Tests &amp; Lint</div><div class="v">8/8 Passing</div></div>
+      <div class="stat"><div class="k">Escrow Paid Out</div><div class="v">2.5 GNOT</div></div>
+      <div class="stat"><div class="k">Active Escrow</div><div class="v">3.0 GNOT</div></div>
+      <div class="stat"><div class="k">On-Chain TXs</div><div class="v">8 Confirmed</div></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;">Walkthrough Demo Video (28s)</h2>
+      <video controls playsinline preload="metadata">
+        <source src="pulsebounty-demo.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;">Verified Onyx Testnet Deployments</h2>
+      <table>
+        <thead><tr><th>Module / Event</th><th>Height</th><th>On-Chain Reference</th></tr></thead>
+        <tbody>
+          <tr><td>Pure Package <code>p/scoring</code></td><td><code>1614092</code></td><td><code>7fUsQLCWW3SFgYwLB/fvM7xFM70jDwKJLVk59H8q5P4=</code></td></tr>
+          <tr><td>Escrow Realm <code>r/pulsebounty</code></td><td><code>1614106</code></td><td><code>fU9P7v/j3kahFdUddU92gndSAJNCPPag5ec9XjSpJLM=</code></td></tr>
+          <tr><td><code>AwardBounty</code> (2.5 GNOT Payout)</td><td><code>1614158</code></td><td><code>7d0YyQfZliwVtsY+ftMkNvuVsLK6apUKiCnHgiK2jic=</code></td></tr>
+          <tr><td><code>CreateBounty</code> #2 (3 GNOT Open)</td><td><code>1614150</code></td><td><code>fuVttrMtsOFSXgA6HvnNasjTpW0hhR1onjE4o2G7Ijg=</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
